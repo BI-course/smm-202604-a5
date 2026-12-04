@@ -61,6 +61,7 @@ At minimum, the video must show, in one continuous walkthrough:
 **Why this matters for grading:** free-tier public deployments are not guaranteed to still exist by the time this is graded. The video is treated as the authoritative record of what was actually working at submission time; a broken link at grading time is not penalized if the video clearly shows that deployment working.
 
 Note that you are required to submit the link to the video and NOT the video itself. The video should NOT be uploaded to your repository—that would be a misuse of GitHub.
+Video link : https://drive.google.com/drive/folders/1cjQo0MLhzO3yREdBCEFfXrniAUIV-QPg
 
 **file:///C:/Users/gikum/Videos/Recording%202026-11-28%20222632.mp4:**
 
