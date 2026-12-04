@@ -6,6 +6,8 @@
 
 Chosen Level of difficulty : **ADVANCED**
 
+**Video link** : https://drive.google.com/drive/folders/1cjQo0MLhzO3yREdBCEFfXrniAUIV-QPg
+
 **Member 1:**
 
 | **Details**                                                                                                                           | **Comment** |    
