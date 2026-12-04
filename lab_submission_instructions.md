@@ -2,7 +2,9 @@
 
 ## Student Details and Individual Member Contributions
 
-**Name of the team on GitHub Classroom:**
+**Name of the team on GitHub Classroom: 202604-A5**
+
+Chosen Level of difficulty : **ADVANCED**
 
 **Member 1:**
 
